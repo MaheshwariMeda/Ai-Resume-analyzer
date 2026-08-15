@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F6F7FB;
+  color: #12131A;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Radial scan-line texture used behind the hero score ring -- the product's
+   signature motif: the resume being "scanned" against the job description. */
+.scan-field {
+  background-image: radial-gradient(circle at 1px 1px, rgba(91,95,239,0.14) 1px, transparent 0);
+  background-size: 18px 18px;
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid #5B5FEF;
+  outline-offset: 2px;
+}
+
+::selection {
+  background: #5B5FEF;
+  color: white;
+}
